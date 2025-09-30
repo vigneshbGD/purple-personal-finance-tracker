@@ -1,0 +1,5 @@
+{
+  "name": "Purple Personal Finance Tracker",
+  "description": "A clean, elegant, and purple-based personal finance tracker to manage accounts, track income and expenses, and visualize spending habits. It features a simple PIN-based lock system for security.",
+  "requestFramePermissions": []
+}
